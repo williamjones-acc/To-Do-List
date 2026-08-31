@@ -1,9 +1,6 @@
-# To-Do List
+## Anggota Tim
 
-Aplikasi To-Do List berbasis HTML, CSS, dan JavaScript.
-
-## Fitur
-- Menambahkan tugas
-- Menandai tugas selesai
-- Menghapus tugas
-- LocalStorage
+- William - PM & QA
+- Ndaroe - UI/UX & Dokumentasi
+- Nadhif - Front-End Developer
+- Adelio - Back-End Developer
